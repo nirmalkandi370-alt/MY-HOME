@@ -1,0 +1,6 @@
+{
+  "appId": "in.novahome.smarthome",
+  "appName": "NovaHome Smart Home",
+  "webDir": "www",
+  "server": {"androidScheme": "https"}
+}
